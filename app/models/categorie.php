@@ -1,6 +1,4 @@
 <?php
-// app/models/categorie.php
-
 function liste_categories(): array
 {
     return Flight::db()
