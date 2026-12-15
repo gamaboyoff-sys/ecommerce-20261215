@@ -36,7 +36,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Ryan | Faneva | terminé |c907ceb|
 | 1 | Table `categorie`, menu issu de la base | Faneva | Ryan | terminé | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 2 | Table `produit`, liste des produits d'une catégorie | Ryan | | terminé | 4dfcf5f |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
